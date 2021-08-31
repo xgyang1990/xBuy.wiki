@@ -1,6 +1,30 @@
-Introduction
+# Introduction
 
-This is an online shopping website. 
+This is an on line shopping website. 
+
+# Function
+SKU display
+Buy
+Activity
+Admin
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
